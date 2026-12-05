@@ -1,0 +1,547 @@
+/* ───────────────────────────────────────────────────────────────
+   SkillPulse – Premium Dark Charcoal × Emerald Theme
+   ─────────────────────────────────────────────────────────────── */
+
+/* ── Design Tokens ───────────────────────────────────────────── */
+:root {
+  /* Backgrounds */
+  --bg:            #0d1117;
+  --surface:       #161b22;
+  --surface-2:     #1c2333;
+  --surface-3:     #21262d;
+
+  /* Accents */
+  --accent:        #10b981;   /* emerald-500   */
+  --accent-light:  #34d399;   /* emerald-400   */
+  --accent-dark:   #059669;   /* emerald-600   */
+  --accent-glow:   rgba(16, 185, 129, 0.15);
+  --teal:          #2dd4bf;   /* teal-400      */
+
+  /* Text */
+  --white:         #f0f6fc;
+  --text:          #e6edf3;
+  --muted:         #8b949e;
+  --subtle:        #6e7681;
+
+  /* Semantic */
+  --success:       #3fb950;
+  --warning:       #d29922;
+  --danger:        #f85149;
+  --info:          #58a6ff;
+
+  /* Borders */
+  --border:        rgba(16, 185, 129, 0.15);
+  --border-subtle: rgba(240, 246, 252, 0.07);
+
+  /* Misc */
+  --radius:        10px;
+  --radius-lg:     14px;
+  --shadow:        0 4px 24px rgba(0, 0, 0, 0.45);
+  --shadow-sm:     0 2px 10px rgba(0, 0, 0, 0.3);
+  --transition:    0.18s ease;
+}
+
+/* ── Streamlit App Shell ─────────────────────────────────────── */
+/* Main background */
+.stApp {
+  background-color: var(--bg) !important;
+}
+
+/* Block container padding */
+.main .block-container {
+  padding-top: 1.75rem;
+  padding-bottom: 3rem;
+  max-width: 1340px;
+}
+
+/* Global text */
+.stApp, .stApp p, .stApp li {
+  color: var(--text);
+}
+
+/* Headings */
+.stApp h1, .stApp h2, .stApp h3, .stApp h4 {
+  color: var(--white);
+  font-weight: 700;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────── */
+[data-testid="stSidebar"] {
+  background: var(--surface) !important;
+  border-right: 1px solid var(--border-subtle) !important;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+  background: var(--surface) !important;
+}
+
+/* Sidebar nav buttons */
+[data-testid="stSidebar"] .stButton > button {
+  background: transparent !important;
+  color: var(--muted) !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--radius) !important;
+  text-align: left !important;
+  font-size: 0.84rem !important;
+  padding: 0.42rem 0.75rem !important;
+  transition: all var(--transition) !important;
+  font-weight: 400 !important;
+  width: 100% !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+  background: var(--accent-glow) !important;
+  color: var(--accent-light) !important;
+  border-color: var(--border) !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:active {
+  background: rgba(16, 185, 129, 0.22) !important;
+  color: var(--accent-light) !important;
+}
+
+/* Sidebar text overrides */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label {
+  color: var(--muted) !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown hr {
+  border-color: var(--border-subtle) !important;
+  margin: 0.6rem 0 !important;
+}
+
+/* Success / warning in sidebar */
+[data-testid="stSidebar"] .stAlert {
+  font-size: 0.78rem !important;
+  padding: 0.4rem 0.75rem !important;
+  border-radius: 8px !important;
+}
+
+/* ── Main Action Buttons ─────────────────────────────────────── */
+.main .stButton > button {
+  background: linear-gradient(135deg, var(--accent-dark), var(--accent)) !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: var(--radius) !important;
+  font-weight: 600 !important;
+  font-size: 0.85rem !important;
+  padding: 0.52rem 1rem !important;
+  transition: all var(--transition) !important;
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.25) !important;
+}
+
+.main .stButton > button:hover {
+  background: linear-gradient(135deg, var(--accent), var(--accent-light)) !important;
+  box-shadow: 0 4px 18px rgba(16, 185, 129, 0.4) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* ── Tabs ────────────────────────────────────────────────────── */
+[data-testid="stTabs"] [data-baseweb="tab-list"] {
+  background: var(--surface-2) !important;
+  border-radius: var(--radius) !important;
+  gap: 2px !important;
+  padding: 4px !important;
+  border: 1px solid var(--border-subtle) !important;
+}
+
+[data-testid="stTabs"] [data-baseweb="tab"] {
+  background: transparent !important;
+  color: var(--muted) !important;
+  border-radius: 8px !important;
+  font-size: 0.84rem !important;
+  font-weight: 500 !important;
+  padding: 0.4rem 1rem !important;
+}
+
+[data-testid="stTabs"] [aria-selected="true"] {
+  background: var(--accent-glow) !important;
+  color: var(--accent-light) !important;
+}
+
+[data-baseweb="tab-highlight"] {
+  background: var(--accent) !important;
+  height: 2px !important;
+}
+
+[data-baseweb="tab-border"] {
+  background: var(--border-subtle) !important;
+}
+
+/* ── Metrics (st.metric) ─────────────────────────────────────── */
+[data-testid="stMetric"] {
+  background: var(--surface-2) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: var(--radius-lg) !important;
+  padding: 1.1rem 1.3rem !important;
+  transition: transform var(--transition), box-shadow var(--transition) !important;
+}
+
+[data-testid="stMetric"]:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 24px rgba(16, 185, 129, 0.12) !important;
+  border-color: var(--border) !important;
+}
+
+[data-testid="stMetricLabel"] > div {
+  color: var(--muted) !important;
+  font-size: 0.78rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+}
+
+[data-testid="stMetricValue"] > div {
+  color: var(--accent-light) !important;
+  font-size: 1.9rem !important;
+  font-weight: 800 !important;
+}
+
+/* ── Dataframe / Table ───────────────────────────────────────── */
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: var(--radius) !important;
+  overflow: hidden !important;
+}
+
+/* ── Info / Warning / Error alerts ──────────────────────────── */
+.stAlert {
+  border-radius: var(--radius) !important;
+  border: none !important;
+  font-size: 0.875rem !important;
+}
+
+/* ── Expander ────────────────────────────────────────────────── */
+[data-testid="stExpander"] > details {
+  background: var(--surface-2) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: var(--radius) !important;
+}
+
+[data-testid="stExpander"] summary {
+  color: var(--muted) !important;
+  font-size: 0.84rem !important;
+}
+
+/* ── Selectbox / Multiselect / Radio ─────────────────────────── */
+[data-testid="stSelectbox"] > div > div,
+[data-testid="stMultiSelect"] > div > div {
+  background: var(--surface-2) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 8px !important;
+  color: var(--text) !important;
+}
+
+/* ── Dividers ────────────────────────────────────────────────── */
+hr {
+  border: none !important;
+  border-top: 1px solid var(--border-subtle) !important;
+  margin: 1rem 0 !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Custom UI Components
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Hero Banner ─────────────────────────────────────────────── */
+.sp-hero {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2rem 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.sp-hero::before {
+  content: "";
+  position: absolute;
+  top: -60px; left: 50%; transform: translateX(-50%);
+  width: 320px; height: 320px;
+  background: radial-gradient(circle, rgba(16,185,129,0.09) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.sp-hero-icon {
+  font-size: 3rem;
+  line-height: 1;
+  margin-bottom: 0.6rem;
+}
+
+.sp-hero h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--accent-light), var(--teal));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 0.4rem;
+}
+
+.sp-hero .sp-hero-sub {
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin-bottom: 0.6rem;
+}
+
+.sp-hero .sp-hero-desc {
+  font-size: 0.9rem;
+  color: var(--subtle);
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.65;
+}
+
+/* ── KPI Cards ───────────────────────────────────────────────── */
+.kpi-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.3rem 1.4rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.kpi-card::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--teal));
+}
+
+.kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(16, 185, 129, 0.15);
+  border-color: var(--border);
+}
+
+.kpi-icon {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.kpi-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--accent-light);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.kpi-label {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 5px;
+}
+
+/* ── Section Header ──────────────────────────────────────────── */
+.section-header {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--white);
+  border-left: 3px solid var(--accent);
+  padding-left: 0.75rem;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+/* ── Feature Cards ───────────────────────────────────────────── */
+.feature-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1rem;
+  min-height: 115px;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  cursor: default;
+}
+
+.feature-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.1);
+  border-color: var(--border);
+}
+
+.feature-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.4rem;
+  line-height: 1;
+}
+
+.feature-title {
+  font-weight: 600;
+  color: var(--white);
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.feature-desc {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ── Insight Cards ───────────────────────────────────────────── */
+.insight-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.insight-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.3rem;
+}
+
+.insight-body {
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.insight-body strong {
+  color: var(--accent-light);
+}
+
+/* ── Skill Tags ──────────────────────────────────────────────── */
+.skill-tag {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--accent-light);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 20px;
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  margin: 2px;
+}
+
+.skill-tag-matched {
+  background: rgba(63, 185, 80, 0.12);
+  color: var(--success);
+  border-color: rgba(63, 185, 80, 0.3);
+}
+
+.skill-tag-missing {
+  background: rgba(248, 81, 73, 0.12);
+  color: var(--danger);
+  border-color: rgba(248, 81, 73, 0.3);
+}
+
+/* ── Alert / Info Boxes ──────────────────────────────────────── */
+.info-box {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  font-size: 0.875rem;
+  margin-bottom: 0.8rem;
+}
+
+.warning-box {
+  background: rgba(210, 153, 34, 0.1);
+  border: 1px solid rgba(210, 153, 34, 0.3);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  color: var(--warning);
+  font-size: 0.84rem;
+}
+
+/* ── Progress Bar ────────────────────────────────────────────── */
+.progress-container { margin: 0.5rem 0; }
+
+.progress-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--border-subtle);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--accent-dark), var(--accent-light));
+  transition: width 0.4s ease;
+}
+
+/* ── Chat ────────────────────────────────────────────────────── */
+.chat-message {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+  font-size: 0.875rem;
+}
+
+.chat-user {
+  background: rgba(16, 185, 129, 0.1);
+  border-left: 3px solid var(--accent);
+}
+
+.chat-assistant {
+  background: rgba(45, 212, 191, 0.07);
+  border-left: 3px solid var(--teal);
+}
+
+/* ── Roadmap ─────────────────────────────────────────────────── */
+.roadmap-step {
+  background: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.roadmap-week {
+  font-size: 0.72rem;
+  color: var(--accent-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Section Divider Label ───────────────────────────────────── */
+.sp-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--subtle);
+  margin: 0.5rem 0 0.4rem;
+  padding: 0 0.1rem;
+}
+
+/* ── Footer ──────────────────────────────────────────────────── */
+.sp-footer {
+  text-align: center;
+  color: var(--subtle);
+  font-size: 0.75rem;
+  padding: 1.2rem 0 0.5rem;
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 1rem;
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .sp-hero h1    { font-size: 1.7rem; }
+  .kpi-value     { font-size: 1.5rem; }
+  .section-header { font-size: 1.1rem; }
+  .sp-hero       { padding: 1.5rem 1rem 1.2rem; }
+}

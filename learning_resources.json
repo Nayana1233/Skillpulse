@@ -1,0 +1,475 @@
+{
+  "career_paths": {
+    "Data Analyst": {
+      "description": "Analyzes data to provide business insights and support decision-making.",
+      "beginner": [
+        {"topic": "Excel & Google Sheets fundamentals", "duration_weeks": 2},
+        {"topic": "SQL basics – SELECT, JOINs, GROUP BY", "duration_weeks": 3},
+        {"topic": "Python basics – variables, loops, functions", "duration_weeks": 3},
+        {"topic": "Pandas & NumPy for data manipulation", "duration_weeks": 3},
+        {"topic": "Statistics fundamentals – mean, median, distributions", "duration_weeks": 2}
+      ],
+      "intermediate": [
+        {"topic": "Advanced SQL – window functions, CTEs, subqueries", "duration_weeks": 3},
+        {"topic": "Data Visualization with Matplotlib & Seaborn", "duration_weeks": 2},
+        {"topic": "Power BI or Tableau dashboards", "duration_weeks": 3},
+        {"topic": "Data cleaning and preprocessing techniques", "duration_weeks": 2},
+        {"topic": "Exploratory Data Analysis (EDA)", "duration_weeks": 2}
+      ],
+      "advanced": [
+        {"topic": "Machine Learning basics for analysts", "duration_weeks": 3},
+        {"topic": "Advanced visualization with Plotly / D3.js", "duration_weeks": 2},
+        {"topic": "Big data tools – Spark basics", "duration_weeks": 3},
+        {"topic": "A/B Testing and statistical inference", "duration_weeks": 2},
+        {"topic": "Storytelling with data for stakeholders", "duration_weeks": 2}
+      ],
+      "projects": [
+        "Sales trend analysis dashboard",
+        "Customer segmentation analysis",
+        "HR attrition analysis",
+        "E-commerce funnel analysis",
+        "COVID-19 data analysis"
+      ],
+      "certifications": [
+        "Google Data Analytics Certificate (Coursera)",
+        "Microsoft Power BI Data Analyst (PL-300)",
+        "IBM Data Analyst Professional Certificate",
+        "Tableau Desktop Specialist"
+      ],
+      "resources": [
+        {"name": "Kaggle – Pandas Course", "type": "free"},
+        {"name": "Mode Analytics SQL Tutorial", "type": "free"},
+        {"name": "DataCamp – Data Analyst Career Track", "type": "paid"},
+        {"name": "Coursera – Google Data Analytics", "type": "paid"}
+      ],
+      "interview_topics": [
+        "SQL query optimization", "Data cleaning steps", "Statistical measures",
+        "Business case studies", "Dashboard design principles", "Null handling"
+      ]
+    },
+    "Data Scientist": {
+      "description": "Builds predictive models and extracts deep insights from complex data.",
+      "beginner": [
+        {"topic": "Python programming fundamentals", "duration_weeks": 3},
+        {"topic": "Statistics and probability", "duration_weeks": 3},
+        {"topic": "SQL for data retrieval", "duration_weeks": 2},
+        {"topic": "NumPy and Pandas", "duration_weeks": 3},
+        {"topic": "Matplotlib/Seaborn visualization", "duration_weeks": 2}
+      ],
+      "intermediate": [
+        {"topic": "Machine Learning – supervised algorithms", "duration_weeks": 4},
+        {"topic": "Machine Learning – unsupervised algorithms", "duration_weeks": 3},
+        {"topic": "Feature engineering and selection", "duration_weeks": 2},
+        {"topic": "Model evaluation and validation", "duration_weeks": 2},
+        {"topic": "Scikit-learn pipelines", "duration_weeks": 2}
+      ],
+      "advanced": [
+        {"topic": "Deep Learning with TensorFlow/PyTorch", "duration_weeks": 5},
+        {"topic": "Natural Language Processing", "duration_weeks": 4},
+        {"topic": "Computer Vision basics", "duration_weeks": 3},
+        {"topic": "MLOps and model deployment", "duration_weeks": 3},
+        {"topic": "Big data with Spark", "duration_weeks": 3}
+      ],
+      "projects": [
+        "Customer churn prediction",
+        "Sentiment analysis of product reviews",
+        "Image classification with CNN",
+        "Recommendation system",
+        "Time series forecasting"
+      ],
+      "certifications": [
+        "IBM Data Science Professional Certificate",
+        "Google Professional ML Engineer",
+        "AWS Certified Machine Learning Specialty",
+        "Coursera Deep Learning Specialization"
+      ],
+      "resources": [
+        {"name": "Kaggle – ML Course", "type": "free"},
+        {"name": "fast.ai – Practical Deep Learning", "type": "free"},
+        {"name": "Coursera – Andrew Ng ML Specialization", "type": "paid"},
+        {"name": "DataCamp – Data Scientist Career Track", "type": "paid"}
+      ],
+      "interview_topics": [
+        "Bias-variance tradeoff", "Cross-validation", "Feature importance",
+        "Gradient descent", "Overfitting solutions", "Precision vs recall",
+        "Hypothesis testing", "Bayesian statistics"
+      ]
+    },
+    "AI Engineer": {
+      "description": "Designs and deploys AI systems, LLMs, and production AI pipelines.",
+      "beginner": [
+        {"topic": "Python advanced – OOP, decorators, generators", "duration_weeks": 3},
+        {"topic": "Linear algebra and calculus for AI", "duration_weeks": 3},
+        {"topic": "Machine Learning fundamentals", "duration_weeks": 4},
+        {"topic": "Neural network basics", "duration_weeks": 3},
+        {"topic": "Git and version control", "duration_weeks": 1}
+      ],
+      "intermediate": [
+        {"topic": "Deep Learning – CNNs, RNNs, Transformers", "duration_weeks": 5},
+        {"topic": "NLP with Hugging Face Transformers", "duration_weeks": 4},
+        {"topic": "Prompt engineering and LLM usage", "duration_weeks": 3},
+        {"topic": "Model fine-tuning techniques (LoRA, QLoRA)", "duration_weeks": 3},
+        {"topic": "Vector databases and RAG systems", "duration_weeks": 3}
+      ],
+      "advanced": [
+        {"topic": "LLMOps and production AI pipelines", "duration_weeks": 4},
+        {"topic": "AI safety, ethics, and responsible AI", "duration_weeks": 2},
+        {"topic": "Multi-modal AI systems", "duration_weeks": 3},
+        {"topic": "AI system architecture and design", "duration_weeks": 3},
+        {"topic": "Distributed training and inference", "duration_weeks": 3}
+      ],
+      "projects": [
+        "Chatbot using LLM + RAG",
+        "AI-powered document summarizer",
+        "Fine-tuned sentiment classifier",
+        "AI image generation pipeline",
+        "Voice assistant with speech-to-text"
+      ],
+      "certifications": [
+        "IBM AI Engineering Professional Certificate",
+        "DeepLearning.AI – LLMOps Specialization",
+        "AWS Certified Machine Learning Specialty",
+        "Google Professional ML Engineer"
+      ],
+      "resources": [
+        {"name": "Hugging Face Courses", "type": "free"},
+        {"name": "DeepLearning.AI Short Courses", "type": "free"},
+        {"name": "fast.ai", "type": "free"},
+        {"name": "Coursera – Deep Learning Specialization", "type": "paid"}
+      ],
+      "interview_topics": [
+        "Transformer architecture", "Attention mechanisms", "Fine-tuning vs RAG",
+        "Prompt engineering patterns", "LLM evaluation metrics", "AI safety"
+      ]
+    },
+    "Machine Learning Engineer": {
+      "description": "Builds, trains and deploys scalable machine learning systems.",
+      "beginner": [
+        {"topic": "Python programming", "duration_weeks": 3},
+        {"topic": "Data manipulation with Pandas", "duration_weeks": 2},
+        {"topic": "Machine Learning fundamentals", "duration_weeks": 4},
+        {"topic": "Statistics for ML", "duration_weeks": 3},
+        {"topic": "Git and Linux basics", "duration_weeks": 2}
+      ],
+      "intermediate": [
+        {"topic": "Advanced ML algorithms – ensemble, boosting", "duration_weeks": 4},
+        {"topic": "Deep Learning fundamentals", "duration_weeks": 4},
+        {"topic": "Feature engineering", "duration_weeks": 2},
+        {"topic": "Model evaluation and tuning", "duration_weeks": 3},
+        {"topic": "Docker and containerization", "duration_weeks": 2}
+      ],
+      "advanced": [
+        {"topic": "MLOps – experiment tracking, model registry", "duration_weeks": 4},
+        {"topic": "Model deployment with FastAPI / Flask", "duration_weeks": 3},
+        {"topic": "Kubernetes for ML workloads", "duration_weeks": 3},
+        {"topic": "Distributed training", "duration_weeks": 3},
+        {"topic": "Data pipelines with Airflow/Prefect", "duration_weeks": 3}
+      ],
+      "projects": [
+        "End-to-end ML pipeline with MLflow",
+        "Real-time fraud detection API",
+        "Model serving with FastAPI",
+        "AutoML system",
+        "A/B testing framework for models"
+      ],
+      "certifications": [
+        "Google Professional ML Engineer",
+        "AWS Certified Machine Learning Specialty",
+        "Databricks Certified ML Professional",
+        "MLflow Certification"
+      ],
+      "resources": [
+        {"name": "Made With ML (Goku Mohandas)", "type": "free"},
+        {"name": "Full Stack Deep Learning", "type": "free"},
+        {"name": "Coursera – ML Engineering for Production", "type": "paid"},
+        {"name": "DataTalks – MLOps Zoomcamp", "type": "free"}
+      ],
+      "interview_topics": [
+        "Model deployment strategies", "A/B testing models", "Feature stores",
+        "Data drift detection", "ML system design", "Latency optimization"
+      ]
+    },
+    "Software Developer": {
+      "description": "Designs, develops and maintains software applications.",
+      "beginner": [
+        {"topic": "Programming fundamentals (Python or Java)", "duration_weeks": 4},
+        {"topic": "Data structures and algorithms", "duration_weeks": 5},
+        {"topic": "Git and GitHub", "duration_weeks": 1},
+        {"topic": "Object-oriented programming", "duration_weeks": 3},
+        {"topic": "SQL and database basics", "duration_weeks": 2}
+      ],
+      "intermediate": [
+        {"topic": "Design patterns – SOLID, MVC, etc.", "duration_weeks": 3},
+        {"topic": "Testing – unit, integration tests", "duration_weeks": 2},
+        {"topic": "REST APIs and HTTP", "duration_weeks": 2},
+        {"topic": "Linux and command line", "duration_weeks": 2},
+        {"topic": "CI/CD pipelines", "duration_weeks": 2}
+      ],
+      "advanced": [
+        {"topic": "System design principles", "duration_weeks": 4},
+        {"topic": "Microservices architecture", "duration_weeks": 3},
+        {"topic": "Containerization with Docker", "duration_weeks": 2},
+        {"topic": "Performance optimization", "duration_weeks": 2},
+        {"topic": "Security best practices", "duration_weeks": 2}
+      ],
+      "projects": [
+        "Task management REST API",
+        "CLI tool with Python",
+        "Full-stack web application",
+        "Design pattern implementations",
+        "Open source contribution"
+      ],
+      "certifications": [
+        "Oracle Certified Java Programmer",
+        "AWS Developer Associate",
+        "Microsoft Certified Azure Developer",
+        "Linux Foundation LFCE"
+      ],
+      "resources": [
+        {"name": "LeetCode – DSA Practice", "type": "free"},
+        {"name": "The Odin Project", "type": "free"},
+        {"name": "Udemy – Complete Python Bootcamp", "type": "paid"},
+        {"name": "CS50 – Harvard OpenCourseWare", "type": "free"}
+      ],
+      "interview_topics": [
+        "Data structures", "Algorithms complexity", "OOP principles",
+        "Database design", "System design", "Coding challenges"
+      ]
+    },
+    "Full Stack Developer": {
+      "description": "Builds both frontend and backend of web applications.",
+      "beginner": [
+        {"topic": "HTML, CSS, JavaScript fundamentals", "duration_weeks": 4},
+        {"topic": "React.js or Vue.js basics", "duration_weeks": 4},
+        {"topic": "Node.js and Express basics", "duration_weeks": 3},
+        {"topic": "SQL and NoSQL databases", "duration_weeks": 3},
+        {"topic": "Git and version control", "duration_weeks": 1}
+      ],
+      "intermediate": [
+        {"topic": "Advanced React – hooks, context, Redux", "duration_weeks": 3},
+        {"topic": "REST API design and development", "duration_weeks": 3},
+        {"topic": "Authentication and authorization (JWT, OAuth)", "duration_weeks": 2},
+        {"topic": "TypeScript", "duration_weeks": 2},
+        {"topic": "Testing – Jest, React Testing Library", "duration_weeks": 2}
+      ],
+      "advanced": [
+        {"topic": "Next.js / server-side rendering", "duration_weeks": 3},
+        {"topic": "GraphQL", "duration_weeks": 2},
+        {"topic": "Docker and deployment", "duration_weeks": 2},
+        {"topic": "Performance optimization and caching", "duration_weeks": 2},
+        {"topic": "Microservices with Node.js", "duration_weeks": 3}
+      ],
+      "projects": [
+        "E-commerce web application",
+        "Real-time chat application",
+        "Social media clone",
+        "Job board application",
+        "SaaS dashboard"
+      ],
+      "certifications": [
+        "Meta Front-End Developer Certificate",
+        "Meta Back-End Developer Certificate",
+        "AWS Certified Developer Associate",
+        "MongoDB Certified Developer"
+      ],
+      "resources": [
+        {"name": "FreeCodeCamp", "type": "free"},
+        {"name": "The Odin Project", "type": "free"},
+        {"name": "Udemy – MERN Stack Course", "type": "paid"},
+        {"name": "Frontend Masters", "type": "paid"}
+      ],
+      "interview_topics": [
+        "React lifecycle", "State management", "RESTful API design",
+        "Database optimization", "Web security (XSS, CSRF)", "Browser performance"
+      ]
+    },
+    "Cloud Engineer": {
+      "description": "Designs, implements and manages cloud infrastructure and services.",
+      "beginner": [
+        {"topic": "Cloud computing fundamentals (AWS/Azure/GCP)", "duration_weeks": 3},
+        {"topic": "Linux and command line", "duration_weeks": 3},
+        {"topic": "Networking basics – TCP/IP, DNS, VPC", "duration_weeks": 3},
+        {"topic": "Python or Bash scripting", "duration_weeks": 3},
+        {"topic": "Git and version control", "duration_weeks": 1}
+      ],
+      "intermediate": [
+        {"topic": "Infrastructure as Code – Terraform", "duration_weeks": 4},
+        {"topic": "Docker and containerization", "duration_weeks": 3},
+        {"topic": "Kubernetes orchestration", "duration_weeks": 4},
+        {"topic": "CI/CD pipelines – Jenkins/GitHub Actions", "duration_weeks": 3},
+        {"topic": "Cloud security and IAM", "duration_weeks": 2}
+      ],
+      "advanced": [
+        {"topic": "Multi-cloud architecture design", "duration_weeks": 3},
+        {"topic": "Site reliability engineering (SRE)", "duration_weeks": 3},
+        {"topic": "Cost optimization strategies", "duration_weeks": 2},
+        {"topic": "Advanced Kubernetes – Helm, service mesh", "duration_weeks": 3},
+        {"topic": "Observability – Prometheus, Grafana, ELK", "duration_weeks": 3}
+      ],
+      "projects": [
+        "Serverless API on AWS Lambda",
+        "Kubernetes cluster setup",
+        "Infrastructure as code with Terraform",
+        "CI/CD pipeline for microservices",
+        "Monitoring dashboard with Grafana"
+      ],
+      "certifications": [
+        "AWS Solutions Architect Associate",
+        "Google Associate Cloud Engineer",
+        "Microsoft Azure Administrator (AZ-104)",
+        "Certified Kubernetes Administrator (CKA)"
+      ],
+      "resources": [
+        {"name": "AWS Free Tier + Documentation", "type": "free"},
+        {"name": "KodeKloud – CKA Practice", "type": "paid"},
+        {"name": "A Cloud Guru", "type": "paid"},
+        {"name": "Linux Foundation Courses", "type": "paid"}
+      ],
+      "interview_topics": [
+        "Cloud architecture patterns", "Disaster recovery", "Security groups",
+        "Load balancing", "Kubernetes concepts", "Cost management"
+      ]
+    },
+    "Cybersecurity Analyst": {
+      "description": "Protects systems, networks and data from cyber threats.",
+      "beginner": [
+        {"topic": "Networking fundamentals – OSI model, protocols", "duration_weeks": 3},
+        {"topic": "Linux and command line", "duration_weeks": 3},
+        {"topic": "Security fundamentals – CIA triad, threats", "duration_weeks": 3},
+        {"topic": "Python for security scripting", "duration_weeks": 3},
+        {"topic": "Cryptography basics", "duration_weeks": 2}
+      ],
+      "intermediate": [
+        {"topic": "Network security and firewalls", "duration_weeks": 3},
+        {"topic": "SIEM tools – Splunk, IBM QRadar", "duration_weeks": 3},
+        {"topic": "Vulnerability assessment and scanning", "duration_weeks": 3},
+        {"topic": "Incident response procedures", "duration_weeks": 2},
+        {"topic": "Web application security (OWASP Top 10)", "duration_weeks": 3}
+      ],
+      "advanced": [
+        {"topic": "Penetration testing methodology", "duration_weeks": 4},
+        {"topic": "Malware analysis and reverse engineering", "duration_weeks": 4},
+        {"topic": "Digital forensics", "duration_weeks": 3},
+        {"topic": "Cloud security", "duration_weeks": 3},
+        {"topic": "Threat intelligence and hunting", "duration_weeks": 3}
+      ],
+      "projects": [
+        "Home lab security setup",
+        "Network packet analysis with Wireshark",
+        "CTF (Capture The Flag) challenges",
+        "Vulnerability scanner script",
+        "Security audit report"
+      ],
+      "certifications": [
+        "CompTIA Security+",
+        "Certified Ethical Hacker (CEH)",
+        "OSCP – Offensive Security Certified Professional",
+        "CISSP – Certified Information Systems Security Professional"
+      ],
+      "resources": [
+        {"name": "TryHackMe", "type": "freemium"},
+        {"name": "HackTheBox", "type": "freemium"},
+        {"name": "Cybrary", "type": "freemium"},
+        {"name": "SANS Institute Courses", "type": "paid"}
+      ],
+      "interview_topics": [
+        "Common attack vectors", "Incident response steps", "Encryption types",
+        "Zero trust architecture", "SIEM queries", "Compliance frameworks"
+      ]
+    },
+    "Business Analyst": {
+      "description": "Bridges business needs and technology solutions through data-driven insights.",
+      "beginner": [
+        {"topic": "Business analysis fundamentals", "duration_weeks": 3},
+        {"topic": "Requirements gathering techniques", "duration_weeks": 3},
+        {"topic": "SQL for data analysis", "duration_weeks": 3},
+        {"topic": "Excel advanced – pivot tables, VLOOKUP", "duration_weeks": 2},
+        {"topic": "Process modeling – BPMN, flowcharts", "duration_weeks": 2}
+      ],
+      "intermediate": [
+        {"topic": "Power BI for business reporting", "duration_weeks": 3},
+        {"topic": "Data analysis with Python/Pandas", "duration_weeks": 3},
+        {"topic": "Agile and Scrum methodology", "duration_weeks": 2},
+        {"topic": "Stakeholder management", "duration_weeks": 2},
+        {"topic": "JIRA and project management tools", "duration_weeks": 1}
+      ],
+      "advanced": [
+        {"topic": "Advanced analytics and predictive modeling", "duration_weeks": 4},
+        {"topic": "Strategic business consulting skills", "duration_weeks": 3},
+        {"topic": "Financial modeling and analysis", "duration_weeks": 3},
+        {"topic": "Enterprise architecture basics", "duration_weeks": 2},
+        {"topic": "Data governance and quality", "duration_weeks": 2}
+      ],
+      "projects": [
+        "Business process improvement analysis",
+        "Market analysis dashboard",
+        "Customer journey mapping",
+        "Requirements specification document",
+        "Cost-benefit analysis report"
+      ],
+      "certifications": [
+        "CBAP – Certified Business Analysis Professional",
+        "PMI-PBA – Professional in Business Analysis",
+        "CCBA – Certification of Competency in Business Analysis",
+        "Agile Analysis Certification (AAC)"
+      ],
+      "resources": [
+        {"name": "IIBA – Business Analysis Body of Knowledge", "type": "paid"},
+        {"name": "Coursera – Business Analysis Fundamentals", "type": "paid"},
+        {"name": "LinkedIn Learning – BA Courses", "type": "paid"},
+        {"name": "Modern Analyst Community", "type": "free"}
+      ],
+      "interview_topics": [
+        "Requirements elicitation", "Use case writing", "Gap analysis",
+        "Process improvement", "Stakeholder communication", "Data analysis"
+      ]
+    },
+    "Data Engineer": {
+      "description": "Builds and maintains data pipelines and infrastructure.",
+      "beginner": [
+        {"topic": "SQL advanced – performance, optimization", "duration_weeks": 3},
+        {"topic": "Python for data engineering", "duration_weeks": 3},
+        {"topic": "Data modeling and warehousing concepts", "duration_weeks": 3},
+        {"topic": "Linux and bash scripting", "duration_weeks": 2},
+        {"topic": "Git and version control", "duration_weeks": 1}
+      ],
+      "intermediate": [
+        {"topic": "Apache Spark for big data processing", "duration_weeks": 4},
+        {"topic": "Apache Kafka for streaming data", "duration_weeks": 3},
+        {"topic": "Apache Airflow for workflow orchestration", "duration_weeks": 3},
+        {"topic": "Cloud data services (AWS Redshift, BigQuery)", "duration_weeks": 3},
+        {"topic": "dbt for data transformation", "duration_weeks": 2}
+      ],
+      "advanced": [
+        {"topic": "Distributed systems design", "duration_weeks": 4},
+        {"topic": "Data lake and lakehouse architecture", "duration_weeks": 3},
+        {"topic": "Real-time streaming architectures", "duration_weeks": 3},
+        {"topic": "Data quality and observability", "duration_weeks": 2},
+        {"topic": "Advanced Kubernetes for data workloads", "duration_weeks": 3}
+      ],
+      "projects": [
+        "ETL pipeline with Airflow",
+        "Real-time data streaming with Kafka",
+        "Data warehouse on cloud",
+        "Data quality monitoring system",
+        "Open-source contribution to data tools"
+      ],
+      "certifications": [
+        "Google Professional Data Engineer",
+        "AWS Certified Data Analytics Specialty",
+        "Databricks Certified Data Engineer Associate",
+        "dbt Analytics Engineering Certification"
+      ],
+      "resources": [
+        {"name": "DataTalks – Data Engineering Zoomcamp", "type": "free"},
+        {"name": "Data Engineering on GCP (Coursera)", "type": "paid"},
+        {"name": "Fundamentals of Data Engineering (book)", "type": "paid"},
+        {"name": "Awesome Data Engineering (GitHub)", "type": "free"}
+      ],
+      "interview_topics": [
+        "ETL vs ELT", "Partitioning strategies", "Schema design",
+        "Pipeline fault tolerance", "Spark optimization", "Data governance"
+      ]
+    }
+  }
+}
